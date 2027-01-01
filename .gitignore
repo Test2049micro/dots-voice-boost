@@ -1,0 +1,11 @@
+build.*/
+*.apk
+*.idsig
+*.jks
+*.pem
+*.pk8
+*.key
+*.keystore
+*.p12
+.DS_Store
+local.properties

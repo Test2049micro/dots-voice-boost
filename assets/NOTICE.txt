@@ -1,0 +1,40 @@
+独立发行声明与开源致谢
+
+本应用基于 Something Voice Boost（Something）修改并独立维护。
+感谢 Something 项目贡献者开源其 Android 语音增强实现。
+本版本的修改、测试、发行和支持由本版本维护者负责。
+本版本与上游项目及 OpenAI 无隶属关系，未获其官方背书。
+
+Independent distribution and acknowledgments
+
+This app is an independently maintained adaptation of Something Voice Boost
+(Something). We thank the Something contributors for their Android voice
+enhancement implementation. The maintainers of this edition are responsible
+for its changes, testing, distribution and support. This edition is not
+affiliated with or endorsed by the upstream project or OpenAI.
+
+https://github.com/Rdeliman/something-voice-boost
+
+Original license / 原项目许可
+
+MIT License
+
+Copyright (c) 2026 Something contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

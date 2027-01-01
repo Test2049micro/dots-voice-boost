@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.test2049micro.dotsboost" android:versionCode="1" android:versionName="1.0.0-beta.1">
+ <uses-sdk android:minSdkVersion="31" android:targetSdkVersion="34"/>
+ <queries><package android:name="com.openai.chatgpt"/></queries>
+ <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+ <uses-permission android:name="android.permission.DUMP"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+ <application android:label="Dots 外放增强" android:allowBackup="false" android:icon="@android:drawable/ic_lock_silent_mode_off" android:theme="@android:style/Theme.Material.NoActionBar">
+  <activity android:name=".Main" android:exported="true">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+  <service android:name=".Boost" android:exported="false" android:foregroundServiceType="specialUse">
+   <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-controlled loudness effect for ChatGPT voice on the built-in speaker"/>
+  </service>
+ </application>
+</manifest>
